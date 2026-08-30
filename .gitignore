@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+AGENTS.md
+Playbook.md
+SKILL.md
